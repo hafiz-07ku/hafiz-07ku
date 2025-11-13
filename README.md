@@ -92,11 +92,11 @@ const skills = {
 
 <div align="center">
   
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866)
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hafiz-07ku&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866)
   
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F8D866&fire=F85D7F&currStreakLabel=F8D866)
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=hafiz-07ku&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F8D866&fire=F85D7F&currStreakLabel=F8D866)
   
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hafiz-07ku&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
 
 </div>
 
@@ -116,7 +116,7 @@ const skills = {
 
 <div align="center">
   
-  ![Trophies](https://github-profile-trophy.vercel.app/?username=yourusername&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1)
+  ![Trophies](https://github-profile-trophy.vercel.app/?username=hafiz-07ku&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1)
 
 </div>
 
@@ -126,7 +126,7 @@ const skills = {
 
 <div align="center">
   
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=react-dark&hide_border=true&area=true)
+  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hafiz-07ku&theme=react-dark&hide_border=true&area=true)
 
 </div>
 
@@ -136,8 +136,8 @@ const skills = {
 
 <div align="center">
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-name-1&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/yourusername/project-name-1)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=yourusername&repo=project-name-2&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/yourusername/project-name-2)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=hafiz-07ku&repo=project-name-1&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/hafiz-07ku/project-name-1)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=hafiz-07ku&repo=project-name-2&theme=radical&hide_border=true&bg_color=0D1117)](https://github.com/hafiz-07ku/project-name-2)
 
 </div>
 
@@ -161,15 +161,15 @@ I'm always interested in connecting with fellow developers, discussing new proje
 
 **💼 Open for interesting projects and collaborations**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sheikh-hafizur-rahman)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/yourusername)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hafiz.07ku@gmail.com)
 
 ---
 
 ⭐️ **If you find my work interesting, don't forget to star my repositories!** ⭐️
 
-![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=blueviolet&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=hafiz-07ku&color=blueviolet&style=for-the-badge)
 
 </div>
 
