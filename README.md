@@ -94,7 +94,7 @@ const skills = {
   
   ![GitHub Stats](https://github-readme-stats-salesp07.vercel.app/api?username=hafiz-07ku&show_icons=true&theme=radical)
   
-  ![GitHub Streak](https://streak-stats.demolab.com/streak?user=hafiz-07ku&theme=radical&hide_border=true)
+  [GitHub Streak](https://streak-stats.demolab.com/streak?user=hafiz-07ku&theme=dark)
   
   ![Top Languages](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=hafiz-07ku&layout=compact&theme=radical)
 
